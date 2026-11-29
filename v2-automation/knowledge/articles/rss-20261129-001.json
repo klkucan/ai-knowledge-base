@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261129-001",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-11-29T16:52:11.834385+00:00",
+  "collected_at": "2026-11-29T16:52:11.834385+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-11-29T16:54:50.851712+00:00"
+}

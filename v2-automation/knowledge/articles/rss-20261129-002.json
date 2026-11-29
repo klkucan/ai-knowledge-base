@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261129-002",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-11-29T16:52:11.834409+00:00",
+  "collected_at": "2026-11-29T16:52:11.834409+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-11-29T16:54:50.851730+00:00"
+}
