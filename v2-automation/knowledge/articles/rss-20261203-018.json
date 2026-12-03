@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261203-018",
+  "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02851",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T10:04:03.745963+00:00",
+  "collected_at": "2026-12-03T10:04:03.745963+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-03T10:06:41.958133+00:00"
+}
