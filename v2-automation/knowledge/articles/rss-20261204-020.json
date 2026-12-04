@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261204-020",
+  "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04688",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:49:28.564138+00:00",
+  "collected_at": "2026-12-04T16:49:28.564138+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-04T16:52:10.852159+00:00"
+}
