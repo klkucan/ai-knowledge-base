@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261205-016",
+  "title": "Evaluating agents entirely on the Hub",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:59:06.572944+00:00",
+  "collected_at": "2026-12-05T16:59:06.572944+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-05T17:01:44.848468+00:00"
+}
