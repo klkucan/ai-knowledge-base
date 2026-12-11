@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261211-009",
+  "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13924",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T01:22:45.725259+00:00",
+  "collected_at": "2026-12-11T01:22:45.725259+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-11T01:25:21.475289+00:00"
+}
