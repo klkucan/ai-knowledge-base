@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261213-005",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/hf-s3ream",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:39:29.124074+00:00",
+  "collected_at": "2026-12-13T23:39:29.124074+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-13T23:42:09.787659+00:00"
+}
