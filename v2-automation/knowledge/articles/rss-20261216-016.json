@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261216-016",
+  "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19294",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:37:29.410163+00:00",
+  "collected_at": "2026-12-16T03:37:29.410163+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-16T03:40:02.737494+00:00"
+}
