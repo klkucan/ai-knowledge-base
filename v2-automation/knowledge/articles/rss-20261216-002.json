@@ -1,11 +1,11 @@
 {
   "id": "rss-20261216-002",
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://twitter.com/paulg/status/2132515722815316160",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-16T03:37:29.061322+00:00",
-  "collected_at": "2026-12-16T03:37:29.061322+00:00",
+  "published_at": "2026-12-16T18:48:09.903189+00:00",
+  "collected_at": "2026-12-16T18:48:09.903189+00:00",
   "summary": "",
   "score": 5,
   "tags": [
@@ -13,5 +13,5 @@
   ],
   "audience": "intermediate",
   "status": "draft",
-  "updated_at": "2026-12-16T03:40:02.737453+00:00"
+  "updated_at": "2026-12-16T18:50:48.440318+00:00"
 }

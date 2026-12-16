@@ -1,11 +1,11 @@
 {
   "id": "rss-20261216-008",
-  "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+  "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19157",
+  "source_url": "https://arxiv.org/abs/2612.22969",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:37:29.410126+00:00",
-  "collected_at": "2026-12-16T03:37:29.410126+00:00",
+  "published_at": "2026-12-16T18:48:10.242976+00:00",
+  "collected_at": "2026-12-16T18:48:10.242976+00:00",
   "summary": "",
   "score": 5,
   "tags": [
@@ -13,5 +13,5 @@
   ],
   "audience": "intermediate",
   "status": "draft",
-  "updated_at": "2026-12-16T03:40:02.737467+00:00"
+  "updated_at": "2026-12-16T18:50:48.440332+00:00"
 }

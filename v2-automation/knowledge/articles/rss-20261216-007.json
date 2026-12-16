@@ -1,11 +1,11 @@
 {
   "id": "rss-20261216-007",
-  "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19067",
+  "source_url": "https://arxiv.org/abs/2612.22966",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:37:29.410121+00:00",
-  "collected_at": "2026-12-16T03:37:29.410121+00:00",
+  "published_at": "2026-12-16T18:48:10.242948+00:00",
+  "collected_at": "2026-12-16T18:48:10.242948+00:00",
   "summary": "",
   "score": 5,
   "tags": [
@@ -13,5 +13,5 @@
   ],
   "audience": "intermediate",
   "status": "draft",
-  "updated_at": "2026-12-16T03:40:02.737463+00:00"
+  "updated_at": "2026-12-16T18:50:48.440328+00:00"
 }
