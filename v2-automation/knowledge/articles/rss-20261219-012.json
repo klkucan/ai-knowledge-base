@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261219-012",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T13:58:54.110355+00:00",
+  "collected_at": "2026-12-19T13:58:54.110355+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-19T14:01:34.370427+00:00"
+}

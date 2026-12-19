@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261219-003",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T13:58:54.110291+00:00",
+  "collected_at": "2026-12-19T13:58:54.110291+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-19T14:01:34.370392+00:00"
+}
