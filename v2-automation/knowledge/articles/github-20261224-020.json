@@ -1,0 +1,17 @@
+{
+  "id": "github-20261224-020",
+  "title": "LibreChat-AI/LibreChat",
+  "source": "github",
+  "source_url": "https://github.com/LibreChat-AI/LibreChat",
+  "author": "LibreChat-AI",
+  "published_at": "2026-12-24T15:33:39Z",
+  "collected_at": "2026-12-24T15:35:29.419961+00:00",
+  "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-24T15:38:10.890918+00:00"
+}
