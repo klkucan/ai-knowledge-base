@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261230-004",
+  "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45484",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:56:38.676701+00:00",
+  "collected_at": "2026-12-30T15:56:38.676701+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-30T15:59:19.273104+00:00"
+}
