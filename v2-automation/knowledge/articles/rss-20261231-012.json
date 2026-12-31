@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261231-012",
+  "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47402",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T16:13:28.607273+00:00",
+  "collected_at": "2026-12-31T16:13:28.607273+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-31T16:16:05.694824+00:00"
+}

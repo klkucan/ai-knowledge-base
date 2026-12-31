@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261231-009",
+  "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47277",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T16:13:28.607260+00:00",
+  "collected_at": "2026-12-31T16:13:28.607260+00:00",
+  "summary": "",
+  "score": 5,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "draft",
+  "updated_at": "2026-12-31T16:16:05.694814+00:00"
+}
